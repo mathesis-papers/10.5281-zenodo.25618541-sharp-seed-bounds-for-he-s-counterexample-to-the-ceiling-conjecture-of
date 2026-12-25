@@ -5,13 +5,15 @@
 We extend Zixuan He’s refutation (30 Nov. 2026, DataCite 10.5281/zenodo.24670029, abstract) of Isgur, Kuznetsov and Tanny’s ceiling conjecture (arXiv:1204.6714v1, p. 9, Conjecture 3.3) by classifying all recursions of their form that generate ⌈3n/8⌉. A finite calculation gives four normal forms. Translating their outer indices gives sharp minima of sixteen initial values for homogeneous recursions and eight when an additive constant is allowed.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25618542](https://doi.org/10.5281/zenodo.25618542)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25618541](https://doi.org/10.5281/zenodo.25618541)
 - License: CC-BY-4.0
 - Version: 1
 - Mathesis record: [isgur-kuznetsov-tanny-2012-conjecture-3-3](https://mathesis-omega-research.apps.chrono-ai.fun/papers/isgur-kuznetsov-tanny-2012-conjecture-3-3?version=1)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny. Mathesis, version 1. https://mathesis-omega-research.apps.chrono-ai.fun/papers/isgur-kuznetsov-tanny-2012-conjecture-3-3?version=1
+Haobo Ma, Wenlin Zhang (2026). Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny. Mathesis, version 1. https://doi.org/10.5281/zenodo.25618542
 
 ## Statement progress
 
