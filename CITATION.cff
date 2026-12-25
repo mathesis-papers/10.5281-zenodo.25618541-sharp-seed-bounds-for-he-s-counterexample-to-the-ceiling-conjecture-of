@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-25"
+version: "1"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/isgur-kuznetsov-tanny-2012-conjecture-3-3?version=1"
+license: "CC-BY-4.0"

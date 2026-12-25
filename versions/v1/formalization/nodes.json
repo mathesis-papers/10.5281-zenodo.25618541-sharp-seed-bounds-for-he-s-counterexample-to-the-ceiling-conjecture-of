@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:1:s1",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S1/Recurrence/MetaFibonacci/IsgurCeilingRecurrenceRefutation.lean"
+      },
+      "lineage": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "isgur-kuznetsov-tanny-2012-conjecture-3-3",
+      "scope": "in_scope",
+      "statement": "Set \\(R(n)=\\lceil 3n/8\\rceil\\) for \\(1\\le n\\le16\\).\nFor each integer \\(n>16\\), put\n\\[\n A=n-R(n-1)-R(n-2),\\qquad B=n-2-R(n-6)-R(n-7).\n\\]\nThen the recursion\n\\[\n R(n)=R(A)+R(A-4)+R(B)+R(B-4)\n\\]\nis well defined and uniquely generates \\(R(n)=\\lceil 3n/8\\rceil\\) for all\npositive integers \\(n\\).",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny",
+      "toolchain": null,
+      "version": 1,
+      "work": "isgur-kuznetsov-tanny-2012-conjecture-3-3"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:1:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S1/Recurrence/MetaFibonacci/IsgurCeilingRecurrenceRefutation.lean"
+      },
+      "lineage": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "isgur-kuznetsov-tanny-2012-conjecture-3-3",
+      "scope": "in_scope",
+      "statement": "A recursion \\(R(n)=\\sum_{i=1}^k R(n-s_i-\\sum_{j=1}^{p_i}R(n-a_{ij}))+\\nu\\)\nwith positive integers \\(k,p_i,a_{ij}\\) and integers \\(s_i,\\nu\\)\ngenerates \\(\\lceil3n/8\\rceil\\) from some positive initial segment if\nand only if it has four summands of order two and normalizes by the\nfollowing rule to constant zero and summands\n\\[\n (0;X),\\quad(4;X),\\quad(2;Y),\\quad(6;Y),\n \\qquad (X,Y)\\in\\left\\{\n \\begin{array}{l}\n ((1,2),(6,7)),\\ ((6,7),(1,2)),\\\\\n ((1,7),(2,6)),\\ ((2,6),(1,7))\n \\end{array}\\right\\}.\n\\]\nHere \\((s;a,b)\\) denotes a shift \\(s\\) and lag pair \\((a,b)\\). To normalize,\nsubtract multiples of eight from the lags to put them in \\(1,\\ldots,8\\),\nsubtracting three from the corresponding shift per eight removed.\nThen reduce each shift to \\(0,\\ldots,7\\) in the same way, adjusting\n\\(\\nu\\) by minus three per eight removed. Allow signed multiples and\nignore the ordering of summands and of lags within each pair.\nThe fourth choice is He's example.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny",
+      "toolchain": null,
+      "version": 1,
+      "work": "isgur-kuznetsov-tanny-2012-conjecture-3-3"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:1:s3",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S1/Recurrence/MetaFibonacci/IsgurCeilingRecurrenceRefutation.lean"
+      },
+      "lineage": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "isgur-kuznetsov-tanny-2012-conjecture-3-3",
+      "scope": "in_scope",
+      "statement": "Among recursions\n\\(R(n)=\\sum_{i=1}^k R(n-s_i-\\sum_{j=1}^{p_i}R(n-a_{ij}))+\\nu\\)\nwith \\(k,p_i,a_{ij}\\) positive integers and \\(s_i,\\nu\\) integers,\nthe minimum number of initial values needed to generate\n\\(\\lceil3n/8\\rceil\\) is sixteen for \\(\\nu=0\\) and eight with\nunrestricted \\(\\nu\\). Exactly \\(\\nu=-6,-3\\) permit eight.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny",
+      "toolchain": null,
+      "version": 1,
+      "work": "isgur-kuznetsov-tanny-2012-conjecture-3-3"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:1:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S1/Recurrence/MetaFibonacci/IsgurCeilingRecurrenceRefutation.lean"
+      },
+      "lineage": "collected:isgur-kuznetsov-tanny-2012-conjecture-3-3:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "isgur-kuznetsov-tanny-2012-conjecture-3-3",
+      "scope": "in_scope",
+      "statement": "The recursion\n\\[\n R(n)=R(U)+R(U-4)+R(V)+R(V-4),\\qquad\n \\begin{aligned}\n U&=n-R(n-2)-R(n-6),\\\\\n V&=n-2-R(n-1)-R(n-7)\n \\end{aligned}\n\\]\ngenerates \\(\\lceil3n/8\\rceil\\) from its first \\(c\\) values\nif and only if the positive integer \\(c\\) is at least eighteen.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Sharp seed bounds for He’s counterexample to the ceiling conjecture of Isgur, Kuznetsov and Tanny",
+      "toolchain": null,
+      "version": 1,
+      "work": "isgur-kuznetsov-tanny-2012-conjecture-3-3"
+    }
+  ]
+}
